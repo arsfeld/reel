@@ -20,8 +20,15 @@
   [![Local Files](https://img.shields.io/badge/Local_Files-🚧_Coming_Soon-grey.svg?style=for-the-badge)](https://github.com/arsfeld/reel)
 </div>
 
-> [!WARNING]
-> **Relm4 Migration In Progress (~85% Complete)**: Reel is being migrated to a fully reactive Relm4 architecture. Core functionality is working but expect some UI polish issues and missing features as we complete the transition.
+> [!IMPORTANT]
+> **Reel is no longer maintained, and this repository is archived.** Its successor is
+> **[Mydia Player](https://mydia.dev/player)**: one player for Plex, Jellyfin and Mydia
+> Server, on Linux (Flatpak), macOS, Windows, Android, iOS and the web. It carries on
+> what Reel set out to do, with Plex Home profiles, offline downloads and hardware-accelerated
+> playback. Get it at [mydia.dev/player](https://mydia.dev/player); the source lives in
+> [getmydia/mydia](https://github.com/getmydia/mydia).
+>
+> The code below stays available for reference. There will be no further releases or fixes.
 
 ## What is Reel?
 
